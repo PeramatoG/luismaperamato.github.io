@@ -58,7 +58,7 @@
             </p>
             <p class="app-meta" data-i18n-key="appPerastageMeta">
               Proyecto gratuito y de código abierto. Última versión disponible en GitHub.
-            </p>
+            </p><div class="release-info" data-release-repo="Perastage" aria-live="polite"></div>
             <div class="app-actions">
               <a
                 class="btn primary"
@@ -116,7 +116,7 @@
             </p>
             <p class="app-meta" data-i18n-key="appPeramesaMeta">
               Versión actual: 3.0.0 · Proyecto abierto en GitHub.
-            </p>
+            </p><div class="release-info" data-release-repo="Peramesa" aria-live="polite"></div>
             <div class="app-actions">
               <a
                 class="btn primary"
@@ -317,5 +317,5 @@
       });
     })();
   </script>
-<dialog id="viewer"><button type="button" aria-label="Close / Cerrar">×</button><img alt=""></dialog><script>const viewer=document.getElementById('viewer');document.querySelectorAll('.app-media img').forEach(img=>{const open=()=>{const target=viewer.querySelector('img');target.src=img.currentSrc||img.src;target.alt=img.alt;viewer.showModal();};img.tabIndex=0;img.setAttribute('role','button');img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});viewer.querySelector('button').onclick=()=>viewer.close();viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});</script></body>
+<dialog id="viewer"><button type="button" aria-label="Close / Cerrar">×</button><img alt=""></dialog><script>const viewer=document.getElementById('viewer');document.querySelectorAll('.app-media img').forEach(img=>{const open=()=>{const target=viewer.querySelector('img');target.src=img.currentSrc||img.src;target.alt=img.alt;viewer.showModal();};img.tabIndex=0;img.setAttribute('role','button');img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});viewer.querySelector('button').onclick=()=>viewer.close();viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});</script><script src="../assets/releases.js" defer></script></body>
 </html>
