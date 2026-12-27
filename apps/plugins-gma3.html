@@ -35,8 +35,8 @@
       </header>
 
       <section class="catalog">
-        <div class="apps">
-          <article class="app-card featured">
+        <div class="catalog-filter"><label for="plugin-search" data-i18n-key="searchLabel">Buscar plugins</label><input id="plugin-search" type="search" data-i18n-attr="placeholder:searchPlaceholder" placeholder="Nombre o descripción"><label for="plugin-category" data-i18n-key="categoryLabel">Categoría</label><select id="plugin-category"><option value="" data-i18n-key="allCategories">Todas</option><option value="color" data-i18n-key="colorCategory">Color</option><option value="presets">Presets</option></select><p id="no-plugins" hidden data-i18n-key="noPlugins">No se encontraron plugins.</p></div><div class="apps">
+          <article class="app-card featured" data-categories="color presets">
             <div class="app-media">
               <img
                 src="../assets/peramato_palgen.png"
@@ -88,7 +88,7 @@
             </div>
           </div></article>
 
-          <article class="app-card featured">
+          <article class="app-card featured" data-categories="color presets">
             <div class="app-media">
               <img
                 src="../assets/color_screenshot.png"
@@ -151,7 +151,7 @@
 
   <script>
     const translations = {
-      es: { navAbout: "Sobre mí",
+      es: { searchLabel:"Buscar plugins",searchPlaceholder:"Nombre o descripción",categoryLabel:"Categoría",allCategories:"Todas",colorCategory:"Color",noPlugins:"No se encontraron plugins.", navAbout: "Sobre mí",
         pageTitle: 'Plugins para GrandMA3',
         pageSubtitle: 'Herramientas para mejorar la programación de color y presets.',
         languageLabel: 'Idioma',
@@ -179,7 +179,7 @@
         footerCopyright: '© Luisma Peramato · 2026',
         footerGithubLink: 'Ver repositorios en GitHub (PeramatoG)'
       },
-      en: { navAbout: "About",
+      en: { searchLabel:"Search plugins",searchPlaceholder:"Name or description",categoryLabel:"Category",allCategories:"All",colorCategory:"Color",noPlugins:"No plugins found.", navAbout: "About",
         pageTitle: 'GrandMA3 plugins',
         pageSubtitle: 'Tools to improve color programming and presets.',
         languageLabel: 'Language',
@@ -296,5 +296,5 @@
       });
     })();
   </script>
-<dialog id="viewer"><button type="button" aria-label="Close / Cerrar">×</button><img alt=""></dialog><script>const viewer=document.getElementById('viewer');document.querySelectorAll('.app-media img').forEach(img=>{const open=()=>{const target=viewer.querySelector('img');target.src=img.currentSrc||img.src;target.alt=img.alt;viewer.showModal();};img.tabIndex=0;img.setAttribute('role','button');img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});viewer.querySelector('button').onclick=()=>viewer.close();viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});</script></body>
+<dialog id="viewer"><button type="button" aria-label="Close / Cerrar">×</button><img alt=""></dialog><script>const viewer=document.getElementById('viewer');document.querySelectorAll('.app-media img').forEach(img=>{const open=()=>{const target=viewer.querySelector('img');target.src=img.currentSrc||img.src;target.alt=img.alt;viewer.showModal();};img.tabIndex=0;img.setAttribute('role','button');img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});viewer.querySelector('button').onclick=()=>viewer.close();viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});</script><script>(()=>{const q=document.getElementById('plugin-search'),c=document.getElementById('plugin-category'),cards=[...document.querySelectorAll('[data-categories]')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();function filter(){let count=0;cards.forEach(card=>{const show=(!c.value||card.dataset.categories.split(' ').includes(c.value))&&norm(card.textContent).includes(norm(q.value.trim()));card.hidden=!show;if(show)count++;});document.getElementById('no-plugins').hidden=count!==0;}q.addEventListener('input',filter);c.addEventListener('change',filter);new MutationObserver(filter).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});filter();})();</script></body>
 </html>
