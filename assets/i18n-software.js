@@ -1,0 +1,60 @@
+window.pageTranslations = {
+      es: { vizStatus:"En desarrollo · Experimental",vizDescription:"Visualizador de iluminación 3D en tiempo real para espectáculos, con importación MVR, interpretación GDTF y recepción Art-Net DMX.",vizMeta:"Complemento independiente de Perastage. Todavía no dispone de una versión oficial empaquetada.",vizRepo:"Ver proyecto",vizDocs:"Compatibilidad GDTF", navAbout: "Sobre mí",
+        pageTitle: 'Software',
+        pageSubtitle: 'Aplicaciones para espectáculos y control de audio.',
+        languageLabel: 'Idioma',
+        languageSelectAria: 'Selector de idioma',
+        backToHome: '← Volver al inicio',
+        appPeramesaName: 'Peramesa',
+        appPeramesaPlatformsMac: 'macOS · Intel / Apple Silicon',
+        appPeramesaPlatformsWin: 'Windows',
+        appPeramesaDescription:
+          'Aplicación para controlar mesas digitales Yamaha compatibles con el protocolo TF mediante cues, con soporte OSC y guardado/carga de shows en CSV.',
+        appPeramesaMeta: 'Versión actual: 3.0.0 · Proyecto abierto en GitHub.',
+        appPeramesaDownloadMacBtn: 'Descargar para macOS (.dmg)',
+        appPeramesaDownloadWinBtn: 'Descargar para Windows (.exe)',
+        appPeramesaReleaseNotesBtn: 'Notas de instalación y más descargas (GitHub)',
+        peramesaScreenshotAlt:
+          'Captura de Peramesa mostrando los faders y controles de cues',
+        appPerastageName: 'Perastage',
+        appPerastagePlatforms: 'Windows · macOS · Linux',
+        appPerastageDescription:
+          'Aplicación gratuita y multiplataforma para abrir, revisar, editar y exportar escenas MVR, con flujos de trabajo GDTF, vistas 2D/3D y herramientas de documentación.',
+        appPerastageMeta: 'Proyecto gratuito y de código abierto. Última versión disponible en GitHub.',
+        appPerastageDownloadBtn: 'Descargar última versión',
+        appPerastageRepoBtn: 'Ver repositorio en GitHub',
+        appPerastageHelpBtn: 'Sitio web de Perastage',
+        perastageScreenshotAlt: 'Captura de Perastage',
+        footerCopyright: '© Luisma Peramato · 2026',
+        footerGithubLink: 'Ver repositorios en GitHub (PeramatoG)'
+      },
+      en: { vizStatus:"In development · Experimental",vizDescription:"Real-time 3D lighting visualizer for live entertainment, with MVR import, GDTF interpretation and live Art-Net DMX reception.",vizMeta:"Standalone companion to Perastage. No official packaged release is available yet.",vizRepo:"View project",vizDocs:"GDTF compatibility", navAbout: "About",
+        pageTitle: 'Software',
+        pageSubtitle: 'Apps for live shows and audio control.',
+        languageLabel: 'Language',
+        languageSelectAria: 'Language selector',
+        backToHome: '← Back to home',
+        appPeramesaName: 'Peramesa',
+        appPeramesaPlatformsMac: 'macOS · Intel / Apple Silicon',
+        appPeramesaPlatformsWin: 'Windows',
+        appPeramesaDescription:
+          'App to control Yamaha digital consoles compatible with the TF protocol using cues, with OSC support and show save/load in CSV.',
+        appPeramesaMeta: 'Current version: 3.0.0 · Open project on GitHub.',
+        appPeramesaDownloadMacBtn: 'Download for macOS (.dmg)',
+        appPeramesaDownloadWinBtn: 'Download for Windows (.exe)',
+        appPeramesaReleaseNotesBtn: 'Installation notes and more downloads (GitHub)',
+        peramesaScreenshotAlt:
+          'Screenshot of Peramesa showing faders and cue controls',
+        appPerastageName: 'Perastage',
+        appPerastagePlatforms: 'Windows · macOS · Linux',
+        appPerastageDescription:
+          'Free, cross-platform desktop application for opening, reviewing, editing and exporting MVR scenes, with GDTF workflows, 2D/3D views and documentation tools.',
+        appPerastageMeta: 'Free and open-source project. Latest release available on GitHub.',
+        appPerastageDownloadBtn: 'Download latest release',
+        appPerastageRepoBtn: 'View repository on GitHub',
+        appPerastageHelpBtn: 'Perastage website',
+        perastageScreenshotAlt: 'Perastage screenshot',
+        footerCopyright: '© Luisma Peramato · 2026',
+        footerGithubLink: 'View repositories on GitHub (PeramatoG)'
+      }
+    };
