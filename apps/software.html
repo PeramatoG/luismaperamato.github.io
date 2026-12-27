@@ -35,7 +35,7 @@
       </header>
 
       <section class="catalog">
-        <div class="apps">
+        <div class="apps" style="display:grid;gap:24px">
           <article class="app-card featured">
             <div class="app-media">
               <img
@@ -61,7 +61,7 @@
             </p>
             <div class="app-actions">
               <a
-                class="btn btn-primary"
+                class="btn primary"
                 href="https://github.com/PeramatoG/Perastage/releases/latest"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -89,7 +89,8 @@
               </a>
             </div>
           </div></article>
-          <article class="app-card featured">
+          <article class="app-card featured" id="peraviz"><div class="app-media"><img src="https://github.com/user-attachments/assets/68ff7d73-55f4-4252-9eec-6d9de47bdcb4" alt="Peraviz" loading="lazy"></div><div class="copy"><div class="eyebrow amber">MVR / GDTF / Art-Net</div><h3 class="app-name">Peraviz</h3><span class="badge" data-i18n-key="vizStatus">En desarrollo · Experimental</span><p data-i18n-key="vizDescription">Visualizador de iluminación 3D en tiempo real para espectáculos, con importación MVR, interpretación GDTF y recepción Art-Net DMX.</p><p class="app-meta" data-i18n-key="vizMeta">Complemento independiente de Perastage. Todavía no dispone de una versión oficial empaquetada.</p><div class="app-actions"><a class="btn primary" href="https://github.com/PeramatoG/Peraviz" data-i18n-key="vizRepo">Ver proyecto</a><a class="btn" href="https://github.com/PeramatoG/Peraviz/blob/main/docs/gdtf-support-matrix.md" data-i18n-key="vizDocs">Compatibilidad GDTF</a></div></div></article>
+<article class="app-card featured">
             <div class="app-media">
               <img
                 src="../assets/peramesa_screenshot.png"
@@ -118,7 +119,7 @@
             </p>
             <div class="app-actions">
               <a
-                class="btn btn-primary"
+                class="btn primary"
                 href="https://github.com/PeramatoG/Peramesa/releases/download/v3.0.0/Peramesa-3.0.0-Setup.exe"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -127,7 +128,7 @@
                 Descargar para Windows (.exe)
               </a>
               <a
-                class="btn btn-primary"
+                class="btn primary"
                 href="https://github.com/PeramatoG/Peramesa/releases/download/v3.0.0/Peramesa.dmg"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -166,7 +167,7 @@
 
   <script>
     const translations = {
-      es: { navAbout: "Sobre mí",
+      es: { vizStatus:"En desarrollo · Experimental",vizDescription:"Visualizador de iluminación 3D en tiempo real para espectáculos, con importación MVR, interpretación GDTF y recepción Art-Net DMX.",vizMeta:"Complemento independiente de Perastage. Todavía no dispone de una versión oficial empaquetada.",vizRepo:"Ver proyecto",vizDocs:"Compatibilidad GDTF", navAbout: "Sobre mí",
         pageTitle: 'Software',
         pageSubtitle: 'Aplicaciones para espectáculos y control de audio.',
         languageLabel: 'Idioma',
@@ -195,7 +196,7 @@
         footerCopyright: '© Luisma Peramato · 2026',
         footerGithubLink: 'Ver repositorios en GitHub (PeramatoG)'
       },
-      en: { navAbout: "About",
+      en: { vizStatus:"In development · Experimental",vizDescription:"Real-time 3D lighting visualizer for live entertainment, with MVR import, GDTF interpretation and live Art-Net DMX reception.",vizMeta:"Standalone companion to Perastage. No official packaged release is available yet.",vizRepo:"View project",vizDocs:"GDTF compatibility", navAbout: "About",
         pageTitle: 'Software',
         pageSubtitle: 'Apps for live shows and audio control.',
         languageLabel: 'Language',
